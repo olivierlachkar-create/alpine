@@ -1,0 +1,175 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: var(--color-overlay);
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: fadeIn 0.2s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.closeButton {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-text);
+  z-index: 101;
+}
+
+/* Photo Viewer */
+.photoContainer {
+  max-width: 90vw;
+  max-height: 80vh;
+}
+
+.photoPlaceholder {
+  width: 320px;
+  height: 420px;
+  max-width: 90vw;
+  background: linear-gradient(135deg, #3a2a1e 0%, #2a1a2e 50%, #1a2a3e 100%);
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-text-muted);
+  font-size: 13px;
+  font-style: italic;
+}
+
+/* Premium Page */
+.premiumContent {
+  text-align: center;
+  padding: 40px 24px;
+  max-width: 360px;
+}
+
+.premiumBadge {
+  font-size: 48px;
+  color: var(--color-gold);
+  margin-bottom: 16px;
+}
+
+.premiumTitle {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.premiumSubtitle {
+  font-size: 14px;
+  color: var(--color-text-muted);
+  margin-bottom: 32px;
+}
+
+.featureList {
+  list-style: none;
+  text-align: left;
+  margin-bottom: 32px;
+}
+
+.featureItem {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 0;
+  font-size: 14px;
+}
+
+.featureCheck {
+  color: var(--color-gold);
+  flex-shrink: 0;
+}
+
+.subscribeButton {
+  width: 100%;
+  padding: 14px;
+  border-radius: var(--radius-full);
+  background: var(--color-gold);
+  color: #1a1a2e;
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  transition: opacity 0.15s;
+}
+
+.subscribeButton:active {
+  opacity: 0.85;
+}
+
+.legalText {
+  font-size: 11px;
+  color: var(--color-text-dim);
+}
+
+/* Onboarding */
+.onboardingContent {
+  text-align: center;
+  padding: 40px 32px;
+  max-width: 360px;
+}
+
+.onboardingSilhouette {
+  color: var(--color-text-muted);
+  margin-bottom: 32px;
+}
+
+.onboardingTitle {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.onboardingText {
+  font-size: 14px;
+  color: var(--color-text-muted);
+  line-height: 1.6;
+  white-space: pre-line;
+  margin-bottom: 32px;
+}
+
+.onboardingDots {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 32px;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--color-text-dim);
+  transition: background 0.2s;
+}
+
+.dotActive {
+  background: var(--color-accent);
+}
+
+.onboardingButton {
+  width: 100%;
+  padding: 14px;
+  border-radius: var(--radius-full);
+  background: var(--color-accent);
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  transition: opacity 0.15s;
+}
+
+.onboardingButton:active {
+  opacity: 0.85;
+}

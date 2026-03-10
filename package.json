@@ -1,0 +1,11 @@
+{
+  "name": "lovup",
+  "version": "2.0.0",
+  "private": true,
+  "description": "LOVUP — Margot est une présence, pas une application",
+  "scripts": {
+    "dev": "cd client && npx vite",
+    "build": "cd client && npx vite build",
+    "preview": "cd client && npx vite preview"
+  }
+}

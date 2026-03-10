@@ -1,0 +1,79 @@
+.bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  background: var(--color-bg-surface);
+  border-top: 1px solid var(--color-border);
+  min-height: var(--input-bar-height);
+}
+
+.roseButton {
+  font-size: 20px;
+  padding: 6px;
+  border-radius: 50%;
+  transition: transform 0.2s;
+}
+
+.roseButton:active {
+  transform: scale(1.3);
+}
+
+.input {
+  flex: 1;
+  height: 38px;
+  padding: 0 14px;
+  background: var(--color-bg-card);
+  border-radius: var(--radius-full);
+  font-size: 14px;
+  color: var(--color-text);
+}
+
+.input::placeholder {
+  color: var(--color-text-dim);
+}
+
+.sendButton {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: var(--color-accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  transition: opacity 0.15s;
+}
+
+.sendButton:active {
+  opacity: 0.8;
+}
+
+.micButton {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: var(--color-accent-soft);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-accent);
+  transition: background 0.2s;
+}
+
+.micButton:active {
+  background: var(--color-accent);
+  color: white;
+}
+
+.inCallIndicator {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 6px 12px;
+  border-radius: var(--radius-full);
+  background: rgba(76, 175, 80, 0.15);
+  color: #4caf50;
+  font-size: 12px;
+  font-weight: 500;
+}

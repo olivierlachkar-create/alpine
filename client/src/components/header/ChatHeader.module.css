@@ -1,0 +1,71 @@
+.header {
+  height: var(--header-height);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 16px;
+  background: var(--color-bg-surface);
+  border-bottom: 1px solid var(--color-border);
+  position: sticky;
+  top: 0;
+  z-index: 20;
+}
+
+.avatarButton {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 4px;
+}
+
+.avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--color-bg-card);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-text-muted);
+  overflow: hidden;
+}
+
+.avatarSvg {
+  width: 28px;
+  height: 28px;
+}
+
+.name {
+  font-weight: 600;
+  font-size: 15px;
+  color: var(--color-text);
+}
+
+.location {
+  font-size: 12px;
+  color: var(--color-text-dim);
+}
+
+.roseCounter {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 6px 10px;
+  border-radius: var(--radius-full);
+  background: var(--color-rose-soft);
+  transition: background 0.2s;
+}
+
+.roseCounter:active {
+  background: var(--color-rose);
+}
+
+.roseIcon {
+  font-size: 16px;
+}
+
+.roseCount {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-rose);
+}

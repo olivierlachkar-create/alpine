@@ -1,0 +1,107 @@
+/* LOVUP Global Styles — Faceless, warm, editorial */
+
+:root {
+  /* Palette chaude — lumière dorée, ambrée, tamisée */
+  --color-bg: #1a1a2e;
+  --color-bg-surface: #222240;
+  --color-bg-card: #2a2a4a;
+  --color-text: #f0e6d8;
+  --color-text-muted: #a89b8c;
+  --color-text-dim: #6b6180;
+  --color-accent: #e8734a;
+  --color-accent-soft: rgba(232, 115, 74, 0.15);
+  --color-rose: #e85d75;
+  --color-rose-soft: rgba(232, 93, 117, 0.15);
+  --color-gold: #d4a853;
+  --color-gold-soft: rgba(212, 168, 83, 0.15);
+  --color-premium-blur: rgba(26, 26, 46, 0.7);
+  --color-bubble-user: #3a3560;
+  --color-bubble-margot: #2a2a4a;
+  --color-border: rgba(240, 230, 216, 0.08);
+  --color-overlay: rgba(10, 10, 20, 0.85);
+
+  /* Voice call aurora gradient */
+  --gradient-aurora: linear-gradient(135deg, #2a1a3e 0%, #3a1a2e 30%, #4a2a1e 60%, #3a2a3e 100%);
+
+  /* Spacing */
+  --header-height: 56px;
+  --input-bar-height: 60px;
+  --drawer-width: 300px;
+  --max-width: 480px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-full: 9999px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  background: var(--color-bg);
+  color: var(--color-text);
+  overflow: hidden;
+  height: 100dvh;
+  width: 100vw;
+}
+
+#root {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+a {
+  color: var(--color-accent);
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+  color: inherit;
+}
+
+input, textarea {
+  font-family: inherit;
+  color: inherit;
+  background: none;
+  border: none;
+  outline: none;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: 2px;
+}
+
+/* Max-width container for desktop */
+.app-container {
+  width: 100%;
+  max-width: var(--max-width);
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+  background: var(--color-bg);
+}

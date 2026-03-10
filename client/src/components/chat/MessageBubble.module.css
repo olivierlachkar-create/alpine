@@ -1,0 +1,42 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  margin: 4px 16px;
+  max-width: 85%;
+}
+
+.user {
+  align-self: flex-end;
+  align-items: flex-end;
+}
+
+.assistant {
+  align-self: flex-start;
+  align-items: flex-start;
+}
+
+.bubble {
+  padding: 10px 14px;
+  border-radius: var(--radius-lg);
+  font-size: 14.5px;
+  line-height: 1.45;
+  word-wrap: break-word;
+}
+
+.bubbleUser {
+  background: var(--color-bubble-user);
+  border-bottom-right-radius: 4px;
+}
+
+.bubbleMargot {
+  background: var(--color-bubble-margot);
+  border-bottom-left-radius: 4px;
+}
+
+.mediaComment {
+  font-size: 13px;
+  font-style: italic;
+  color: var(--color-text-muted);
+  margin-top: 4px;
+  padding: 0 4px;
+}

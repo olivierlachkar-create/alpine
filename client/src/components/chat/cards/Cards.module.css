@@ -1,0 +1,198 @@
+/* Shared card styles */
+.card {
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background: var(--color-bg-card);
+  margin-top: 6px;
+  cursor: pointer;
+  transition: opacity 0.15s;
+  position: relative;
+}
+
+.card:active {
+  opacity: 0.85;
+}
+
+/* YouTube */
+.youtubeThumbnail {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  background: #000;
+  overflow: hidden;
+}
+
+.thumbnailImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.playButton {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: rgba(229, 45, 39, 0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Map */
+.mapPreview {
+  height: 100px;
+  background: linear-gradient(135deg, #2a3a4a 0%, #1a2a3a 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+}
+
+.mapPinIcon {
+  color: var(--color-accent);
+}
+
+.mapLabel {
+  font-size: 11px;
+  color: var(--color-text-muted);
+}
+
+.mapDetails {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.rating {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  font-size: 12px;
+  color: var(--color-gold);
+  font-weight: 600;
+}
+
+.price {
+  font-size: 12px;
+  color: var(--color-text-muted);
+}
+
+/* Photo */
+.photoWrapper {
+  width: 100%;
+  overflow: hidden;
+}
+
+.photoPlaceholder {
+  aspect-ratio: 3 / 4;
+  background: linear-gradient(135deg, #3a2a1e 0%, #2a1a2e 50%, #1a2a3e 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.photoPlaceholderText {
+  font-size: 13px;
+  color: var(--color-text-muted);
+  font-style: italic;
+  text-align: center;
+}
+
+.premiumPhoto {
+  aspect-ratio: 3 / 4;
+  background: linear-gradient(135deg, #3a2a1e 0%, #2a1a2e 50%, #1a2a3e 100%);
+  filter: blur(20px);
+  position: relative;
+}
+
+.premiumOverlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: var(--color-premium-blur);
+  color: var(--color-gold);
+  font-weight: 600;
+  font-size: 14px;
+  filter: none;
+  backdrop-filter: blur(0px);
+}
+
+/* Link */
+.linkCard {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 12px;
+  gap: 10px;
+}
+
+.linkFavicon {
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-sm);
+  background: var(--color-bg-surface);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: var(--color-text-muted);
+}
+
+.linkBody {
+  flex: 1;
+  min-width: 0;
+}
+
+.linkDomain {
+  font-size: 11px;
+  color: var(--color-text-dim);
+  margin-top: 2px;
+}
+
+/* Shared */
+.cardBody {
+  padding: 10px 12px;
+}
+
+.cardTitle {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-text);
+  line-height: 1.3;
+}
+
+.cardSubtitle {
+  font-size: 12px;
+  color: var(--color-text-muted);
+  margin-top: 2px;
+}
+
+.saveButton {
+  position: absolute;
+  bottom: 8px;
+  right: 8px;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-text-muted);
+  transition: color 0.2s, background 0.2s;
+}
+
+.saveButton:active {
+  color: var(--color-rose);
+  background: var(--color-rose-soft);
+}
